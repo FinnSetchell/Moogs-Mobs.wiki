@@ -1,1 +1,2 @@
+**If you wish to support us by using our Bisect Hosting code, please use the [link,](https://bisecthosting.com/moogsmods) as the code alone will not give us anything!**
 ![](https://www.bisecthosting.com/images/CF/Moogs_Mobs/BH_NU_PROMO.png)
