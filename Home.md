@@ -102,5 +102,3 @@ It does not require any settings to be changed for it and should work with most 
 CTTC is a quest modpack that will teach you some of the most well known big mods like: create, astral sorcery, ars nouveau and botania. Each of these mods has its own area and should be played accordingly in that area in the world. The world may be explored by any means you can think of, so there is lots of freedom to explore, and you can take on the quests whenever you want them. 
 
 [modpack](https://www.curseforge.com/minecraft/modpacks/cure-to-the-crimson)   -   [Discord](https://discord.com/invite/nnEMAAEr2n)
-
-[![BHsponser](https://www.bisecthosting.com/images/CF/Moogs_Mobs/BH_NU_PROMO.png)](https://bisecthosting.com/moogsmods)
