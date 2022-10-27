@@ -1,1 +1,1 @@
-https://www.bisecthosting.com/images/CF/Moogs_Mobs/BH_NU_PROMO.png
+![](https://www.bisecthosting.com/images/CF/Moogs_Mobs/BH_NU_PROMO.png)
